@@ -1,0 +1,7 @@
+target/
+.nb-gradle/
+nbactions.xml
+*.properties
+!*.example.properties
+src/main/java/com/company/huginn_class/conexion/ConexionBD.java
+src/main/java/com/company/huginn_class/conexion/TestConexion.java
